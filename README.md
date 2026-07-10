@@ -4,10 +4,11 @@ A simple and responsive calculator built using HTML, CSS, and JavaScript.
 
 ## ✨ Features
 
-- Basic arithmetic operations
+- Arithmetic operations
 - Responsive design
 - Clean user interface
 - Fast calculations
+- Scientific Operation
 
 ## 🛠 Technologies Used
 
