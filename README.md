@@ -1,8 +1,8 @@
-# 🧮 Calculator App
+# Calculator App
 
 A simple and responsive calculator built using HTML, CSS, and JavaScript.
 
-## ✨ Features
+## Features
 
 - Arithmetic operations
 - Responsive design
@@ -10,16 +10,16 @@ A simple and responsive calculator built using HTML, CSS, and JavaScript.
 - Fast calculations
 - Scientific Operation
 
-## 🛠 Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 
-## 🚀 Live Demo
+## Live Demo
 
 (https://maryamahmed143.github.io/calculator-app/)
 
-## 👩‍💻 Author
+## Author
 
 Maryam Ahmed
